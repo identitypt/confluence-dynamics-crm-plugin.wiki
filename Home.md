@@ -9,7 +9,7 @@ First, you must have installed Microsoft Dynamics CRM for client access over the
 Second, in order for your Confluence instance to be able to access data from your DCRM instance, the Dynamics CRM Integration plugin makes use of [Cross-Origin Resource Sharing](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS). For this to work, the domain serving your DCRM instance must send the appropriate headers. To configure this, log on to the server where your DCRM instance is running and access the **Internet Information Services (IIS) Manager**, select your Microsoft Dynamics CRM in Sites, and click _HTTP Response Headers_ in the IIS tab. Add the two following headers:
 
 * **Access-Control-Allow-Credentials** value: true
-* **Access-Control-Allow-Origin** value: <your Confluence domain>
+* **Access-Control-Allow-Origin** value: \<your Confluence domain\>
 
 That's it, if you have any trouble with this section you should consult the official Microsoft documentation for Dynamics CRM, since in-depth installation and configuration of DCRM is really outside the scope of this guide.
 
