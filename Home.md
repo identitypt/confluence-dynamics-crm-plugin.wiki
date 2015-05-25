@@ -26,4 +26,4 @@ displayed in the **Information** drop-down menu. When you finish editing the pag
 
 # Future Work
 
-Have any suggestions or criticism? Do not hesitate to get in contact with us at the email provided in the Atlassian Marketplace supportm page for the plugin!
+Have any suggestions or criticism? Do not hesitate to get in contact with us at the email provided in the Atlassian Marketplace support page for the plugin!
