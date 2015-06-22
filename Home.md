@@ -17,12 +17,17 @@ That's it, if you have any trouble with this section you should consult the offi
 
 Simply download the plugin JAR and install it to Confluence using the Universal Plugin Manager. After installation, you can access the plugin configuration page by clicking the "Configure" button on the Universal Plugin Manager or by navigating to http(s)://\<your Confluence instance URL\>/plugins/servlet/identitycrm/admin.
 
-In this page, simply enter the URL to your Organization Root in DCRM (which could be something like https://ServerName.DomainName.com/OrganizationName/) and the plugin will attempt to validate the URL. If it's a valid URL, the browser should launch a pop-up prompting you for your DCRM user credentials. At this moment, you're not actually required to enter valid credentials, the plugin will accept the URL and save the settings independent of the success of this authentication. This happens because we're simply tring to analyzing the header of the response to determine if the DCRM instance is returning the necessary headers for [Cross-Origin Resource Sharing](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS), as mentioned in the previous section.
+In this page, simply enter the URL to your Organization Root in DCRM (which could be something like https://ServerName.DomainName.com/OrganizationName/) and the plugin will attempt to validate the URL. If it's a valid URL, the browser should launch a pop-up prompting you for your DCRM user credentials. At this moment, you're not actually required to enter valid credentials, the plugin will accept the URL and save the settings independent of the success of this authentication. This happens because the plugin is only analyzing the header of the response to determine if the DCRM instance is returning the necessary headers for [Cross-Origin Resource Sharing](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS), as mentioned in the previous section.
 
 # Using the plugin
 
-After installing and succesfully setting up the plugin, you're ready to display DCRM data in any Confluence Page. Whene diting a page, simply select Insert \> Other Macros, search for "Dynamics CRM Integration", enter the name to search for in all DCRM accounts in the **Account** field (select the **Match** checkbox if you want a single account returned that matches exactly the name provided) and choose what information you want
-displayed in the **Information** drop-down menu. When you finish editing the page, you will be prompted for your user credential (as well as any user accessing that same page) and a table with the requested information will be displayed.
+After installing and succesfully setting up the plugin, you're ready to display DCRM data in any Confluence Page. 
+When editing a page, simply select Insert \> Other Macros, search for "Dynamics CRM Integration", enter the name to search for in all DCRM accounts in the **Account** field (select the **Match** checkbox if you want a single account returned that matches exactly the name provided) and choose what information you want
+displayed in the **Information** drop-down menu. 
+
+![Maco Window](https://marketplace-cdn.atlassian.com/files/images/5387329b-08f2-45cd-9727-7f4503ccddab.png)
+
+When you finish editing the page, you will be prompted for your user credential (as well as any user accessing that same page) and a table with the requested information will be displayed.
 
 # Future Work
 
