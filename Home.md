@@ -2,7 +2,7 @@ Welcome to the Dynamics CRM Integration Plugin for Confluence wiki!
 
 # Preparing Microsoft Dynamics CRM instance
 
-Before using the plugin, any DCRM instance you want to extract data from must be properly configured to interact with the plugin. If you're not responsible for your DCRM instance, please contact your IT support.
+Before using the plugin, any DCRM instance you want to extract data from must be properly configured to interact with the plugin. If you're not responsible for your DCRM instance, please contact IT support.
 
 First, you must have installed Microsoft Dynamics CRM for client access over the Internet, or an Internet-facing Deployment (IFD). Consult official Microsoft documentation for details on this process. 
 
